@@ -19,7 +19,7 @@ import java.util.*
 @Suppress("ClassName")
 class NMS_26_4 private constructor() : Version {
     companion object : VersionHeader {
-        override val supportedVersion = listOf("26.4")
+        override val supportedVersion = listOf("26.4", "26.4.1")
 
         override fun new() = NMS_26_4()
     }
